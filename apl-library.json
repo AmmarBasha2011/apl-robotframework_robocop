@@ -1,20 +1,20 @@
 {
-  "name": "robotframework_robocop",
-  "package": "robotframework-robocop",
-  "version": "1.0.0",
-  "title": "مكتبة robotframework_robocop — مكتبة robocop للغة APL للغة APL",
-  "description": "مكتبة robocop للغة APL. كلمات عربية للغة APL تلف حزمة robocop.",
-  "entry": "robotframework_robocop_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotframework-robocop"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robotframework_robocop"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_robocop"
+ "name": "robotframework_robocop",
+ "package": "robotframework-robocop",
+ "version": "1.0.0",
+ "title": "مكتبة robotframework_robocop للغة APL",
+ "description": "مكتبة robocop للغة APL. كلمات عربية للغة APL تلف حزمة robocop.",
+ "entry": "robotframework_robocop_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotframework-robocop"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robotframework_robocop"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robotframework_robocop"
 }
